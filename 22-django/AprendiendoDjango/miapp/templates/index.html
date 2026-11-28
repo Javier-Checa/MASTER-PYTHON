@@ -31,7 +31,12 @@
 </ul>
 
 <p>Creado por {{nombre}}</p>
-<p> Año de creación: 2026</p>
+
+<p> Años hasta el 2050: </p>
+<ul>
+   {% for year in years %}
+      <li>{{year}} </li>
+   {% endfor %}
 
 
 {% endblock %}
