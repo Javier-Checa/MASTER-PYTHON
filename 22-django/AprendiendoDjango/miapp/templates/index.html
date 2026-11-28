@@ -35,7 +35,11 @@
 <p> Años hasta el 2050: </p>
 <ul>
    {% for year in years %}
-      <li>{{year}} </li>
+      {% if year % 2 == 0 %}
+         <li style="color: red;">{{year}} </li>
+      {% else %}
+         <li>{{year}} </li>
+      {% endif %}
    {% endfor %}
 
 
