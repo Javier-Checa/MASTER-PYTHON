@@ -32,13 +32,14 @@
 
 <p>Creado por {{nombre}}</p>
 
-<p> Años  pares hasta el 2050: </p>
+<p> Años pares hasta el 2050: </p>
 <ul>
    {% for year in years %}
-      {% if year % 2 == 0 %}
-         <li>{{year}} </li>
-
+      {% if year|divisibleby:2 %}
+         <li>{{year}}</li>
       {% endif %}
+   {% empty %}
+      <strong>NO HAY AÑOS QUE MOSTRAR</strong>
    {% endfor %}
 
 
