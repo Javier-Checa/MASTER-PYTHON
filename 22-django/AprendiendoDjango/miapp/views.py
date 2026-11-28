@@ -30,14 +30,15 @@ layout = """
 
 def index(request):
     
-    html = """
+    """
+    html = ""
         <h1>Proyecto Web con Django</h1>
         <p>Creado por Javier Checa</p>
         <p>Estamos en la ruta: <strong>/</strong></p>
         <br>
         <p> Años hasta el 2050: </p>
         <ul>
-    """
+    ""
     year = 2026
         
     while year <= 2050:
@@ -46,6 +47,10 @@ def index(request):
             year += 1
             
     html += "</ul>"
+    """
+    
+    year = 2026
+    hasta = range(year,2051)
         
     nombre = "Javier Checa Martínez"
     lenguajes = ['Python', 'JavaScript', 'C#', 'Java', 'PHP', 'C++', 'Ruby', 'Go', 'Swift', 'Kotlin']    
@@ -55,7 +60,8 @@ def index(request):
         'title' : 'Página Landing',
         'mi_variable' : 'Soy un dato que está en la vista',
         'nombre' : nombre,
-        'lenguajes' : lenguajes
+        'lenguajes' : lenguajes,
+        'years' : hasta
     })
 
 def tictactoe(request):
