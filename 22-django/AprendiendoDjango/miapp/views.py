@@ -53,7 +53,7 @@ def index(request):
     hasta = range(year,2051)
         
     nombre = "Javier Checa Martínez"
-    lenguajes = ['Python', 'JavaScript', 'C#', 'Java', 'PHP', 'C++', 'Ruby', 'Go', 'Swift', 'Kotlin']    
+    lenguajes = ['Python', 'JavaScript', 'C#', 'Java', 'PHP', 'C++', 'Ruby', 'Go']    
     #lenguajes = [] 
         
     return render(request, "index.html", {
