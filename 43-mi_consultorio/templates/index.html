@@ -42,6 +42,8 @@
         button.btn:hover { background: var(--primary-hover); }
         button.btn-danger { background: var(--danger); }
         button.btn-danger:hover { background: #c53030; }
+        button.btn-success { background: var(--success); }
+        button.btn-success:hover { background: #2f855a; }
 
         /* Tables */
         .table-container { background: var(--card-bg); border-radius: 8px; border: 1px solid var(--border); overflow-x: auto; }
@@ -98,7 +100,7 @@
                     <input type="text" id="cita-motivo" placeholder="Ej. Chequeo general, Dolor agudo...">
                 </div>
                 <div class="full-width">
-                    <button type="submit" class="btn">Agendar Cita</button>
+                    <button type="submit" class="btn btn-danger">Agendar Cita</button>
                     <button type="button" class="btn btn-danger" onclick="limpiarFormCita()" style="display:none;" id="btn-cancelar-cita">Cancelar Edición</button>
                 </div>
             </form>
@@ -142,7 +144,7 @@
                     <input type="email" id="paciente-email">
                 </div>
                 <div class="full-width">
-                    <button type="submit" class="btn">Guardar Paciente</button>
+                    <button type="submit" class="btn btn-success">Guardar Paciente</button>
                     <button type="button" class="btn btn-danger" onclick="limpiarFormPaciente()" style="display:none;" id="btn-cancelar-paciente">Cancelar Edición</button>
                 </div>
             </form>
