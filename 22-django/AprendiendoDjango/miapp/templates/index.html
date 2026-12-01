@@ -4,6 +4,8 @@
 
 {% block content %}
 
+{% include 'fecha-actual.html' %}
+
 <!-- Esto es un comentario en HTML -->
 
  {%comment 'Esto es un comentariio en Django; Nota para el comentario'%}
@@ -42,5 +44,6 @@
       <strong>NO HAY AÑOS QUE MOSTRAR</strong>
    {% endfor %}
 
+{% include 'fecha-actual.html' %}
 
 {% endblock %}
