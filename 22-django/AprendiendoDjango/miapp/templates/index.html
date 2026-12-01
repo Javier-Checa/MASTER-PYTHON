@@ -4,8 +4,6 @@
 
 {% block content %}
 
-{% include 'fecha-actual.html' %}
-
 <!-- Esto es un comentario en HTML -->
 
  {%comment 'Esto es un comentariio en Django; Nota para el comentario'%}
@@ -13,6 +11,8 @@
  {% endcomment %}
 
 <h1 class="title">{{title}}</h1>
+
+{% include 'fecha-actual.html' %}
 
 <p>{{mi_variable}}</p>
 
