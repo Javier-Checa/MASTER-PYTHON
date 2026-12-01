@@ -1,2 +1,11 @@
 <h2>Bienvenido, {{nombre}}</h2>
 <h3>Estamos en el año 2026</h3>
+<ul>
+   {% for year in years %}
+      {% if year|divisibleby:2 %}
+         <li>{{year}}</li>
+      {% endif %}
+   {% empty %}
+      <strong>NO HAY AÑOS QUE MOSTRAR</strong>
+   {% endfor %}
+</ul>
