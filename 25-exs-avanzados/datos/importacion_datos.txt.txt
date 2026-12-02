@@ -1,0 +1,210 @@
+########## Archivo JSON Ejercicio 13 ###########
+
+{
+  "salarios": [
+    {
+      "num": 236417,
+      "nombre_completo": "Jean Detoile",
+      "funcion": "Ingeniero",
+      "edad": 41,
+      "salario": 4500
+    },
+    {
+      "num": 184369,
+      "nombre_completo": "Marie Leroy",
+      "funcion": "Comercial",
+      "edad": 29,
+      "salario": 3100
+    },
+    {
+      "num": 3,
+      "nombre_completo": "Julien Dupont",
+      "funcion": "Responsable de Marketing",
+      "edad": 38,
+      "salario": 3700
+    }
+  ]
+}
+
+
+
+#######################################################
+#### Manipulación de datos con Pandas y Numpy #########
+#######################################################
+
+#### Ejercicio 60
+
+datos = {
+    'nombre_producto': ['portátil', 'Smartphone', 'Auriculares', 'Cámara', 'Impresora', 
+                        'Pantalla', 'Teclado', 'Ratón', 'Reloj inteligente', 'Tableta'],
+    'categoría': ['Computadoras', 'Electrónica', 'Accesorios', 'Fotografía', 'Suministros de oficina', 
+                  'Electrónica', 'Accesorios', 'Accesorios', 'Electrónica', 'Computadoras'],
+    'precio': [799.99, 569.99, np.nan, 399.99, 129.99, 179, 49.99, 29.99, 168.97, 274.99],
+    'evaluación': [4.2, 4.7, 3.9, 4.9, 2.5, np.nan, 4.0, 3.8, 4.6, 4.4],
+    'en_stock': [True, True, False, True, True, False, True, True, False, True],
+    'cantidad_stock': [17, 59, 0, 12, 5, 0, 30, 20, 0, 49],
+    'peso': [2.5, 0.3, 0.25, 1.1, 6.0, 4.5, 0.8, 0.2, 0.1, 0.5]
+}
+
+
+
+#### Ejercicio 61
+
+
+datos = {
+    'producto_ref': ['JC001', 'TS002', 'VH003', 'BC004', 'CC005', 'S006', 'FS007', 'C008', 'CS009', 'PL010'],
+    'nombre_producto': ['Vaquero Clásico', 'Camiseta', 'Chaqueta de Invierno', 'Botas de Cuero', 'Calcetines de Algodón',
+                        'Pantalón Corto', 'Pañuelo de Seda', 'Gorra', 'Zapatillas Deportivas', 'Suéter de Lana'],
+    'fact_ano_anterior': [49500, 45020, 30900, 20000, np.nan, 10000, 25000, 18000, 22000, 16000],
+    'fact_ano_actual': [51000, 48500, 32040, np.nan, 15000, 12000, 30000, np.nan, 24000, 17000],
+    'cant_vendida_ano_actual': [4500, 5000, 4000, 3500, 2100, np.nan, 3500, 2500, np.nan, 1800],
+    'evaluacion': ['excelente', 'excelente', 'media', 'mala', 'buena', 'media', 'excelente', np.nan, 'mala', np.nan]
+}
+
+#### Ejercicio 62
+
+datos_tabla1 = {
+    'nombre_empleado': ['Julien', 'Alice', 'Robert', 'Marie', 'Jerôme'],
+    'apellido_empleado': ['Lepont', 'Ducandas', 'Martin', 'Beautemps', 'Wagner'],
+    'departamento': ['RRHH', 'Marketing', 'Informática', 'Finanzas', 'Ventas'],
+    'salario': [50000, 60000, 70000, 65000, 55000]
+}
+
+datos_tabla2 = {
+    'nombre_empleado': ['Julien', 'Alice', 'Robert', 'Marie'],
+    'apellido_empleado': ['Lepont', 'Ducandas', 'Martin', 'Beautemps'],
+    'correo': ['julien.lepont@ejemplo.com', 'alice.ducandas@ejemplo.com', 'robert.martin@ejemplo.com',
+               'marie.beautemps@ejemplo.com'],
+    'edad': [29, 31, 43, 34],
+    'anios_experiencia': [5, 8, 20, 12]
+}
+
+datos_tabla3 = {
+    'nombre_empleado': ['Julien', 'Alice', 'Robert'],
+    'apellido_empleado': ['Lepont', 'Ducandas', 'Martin'],
+    'rango': ['Senior', 'Manager', 'Líder'],
+    'puntaje': [8.5, 7, 5]
+}
+
+#### Ejercicio 64
+
+datos = {
+    'nombre_producto': ['Ordenador_portátil', 'Smartphone', 'Auriculares', 'Cámara', 'Impresora',
+                        'Pantalla', 'Teclado', 'Ratón', 'Reloj_inteligente', 'Tableta'],
+    'categoría': ['Ordenadores', 'Electrónica', 'Accesorios', 'Fotografía', 'Suministros de oficina',
+                  'Electrónica', 'Accesorios', 'Accesorios', 'Electrónica', 'Ordenadores'],
+    'precio': [799.99, 569.99, np.nan, 399.99, 129.99, 179, 49.99, 29.99, 168.97, 274.99],
+    'evaluación': [4.2, 4.7, 3.9, 4.9, 2.5, np.nan, 4.0, 3.8, 4.6, 4.4],
+    'en_stock': [True, True, False, True, True, False, True, True, False, True],
+    'cantidad_stock': [17, 59, 0, 12, 5, 0, 30, 20, 0, 49],
+    'peso': [2.5, 0.3, 0.25, 1.1, 6.0, 4.5, 0.8, 0.2, 0.1, 0.5]
+}
+
+
+
+
+
+#### Ejercicio 65
+
+datos = {
+    'cliente_ref': [256974, 217869, 354785, 277369, 512879, 147798, 411039, 310000, 136987, 220998],
+    'edad': [27, 31, 57, 36, 30, 62, 24, 19, 51, 48],
+    'sexo': ['Masculino', 'Femenino', 'Masculino', 'Femenino', 'Masculino', 'Masculino', 'Femenino', 'Masculino', 'Femenino', 'Femenino'],
+    'ciudad': ['París', 'Lille', 'Lille', 'Marsella', 'Burdeos', 'París', 'Estrasburgo', 'Metz', 'Lyon', 'París'],
+    'monto_ultima_compra': [310.5, 115, 68, 225, 95, 410, 143.75, 19.20, 300.00, 15020],
+    'categoría_compra': ['Electrónica', 'Artículos del hogar', 'Moda', 'Electrónica', 'Artículos del hogar',
+                         'Moda', 'Electrónica', 'Artículos del hogar', 'Electrónica', 'Moda']
+}
+
+
+
+
+#### Ejercicio 66
+
+datos_diccionario = {
+    "modelo_auto": ["Toyota Corolla", "Peugeot 307", "Ford Focus", "Bmw Serie 1", "Audi A5", "Nissan Altima", "Tesla Model 3"],
+    "ano": [2010, 2012, 2015, 2018, 2020, 2017, 2019],
+    "precio": [4500, 5000, 11000, 30000, 38500, 11300, 39200],
+    "kilometraje": [105000, 92000, 50000, 29000, 19300, 58350, 14500],
+    "tipo_combustible": ["Gasolina", "Diésel", "Gasolina", "Diésel", "Gasolina", "Gasolina", "Eléctrico"],
+    "potencia_hp": [132, 140, 290, 255, 220, 179, 283],
+    "tamaño_motor": [1.8, 1.6, 3.5, 2.0, 2.0, 2.5, None]
+}
+
+
+
+#######################################################
+#### Base de datos SQLite #############################
+#######################################################
+
+
+#### Ejercicio 83
+
+datos_tabla8 = [
+    (1, 'Toyota', 'Corolla', 2020, 3, '2023-03-01', '2023-03-07', 290),
+    (2, 'Renault', 'Clio', 2019, 9, '2023-06-03', '2023-06-10', 315),
+    (3, 'Ford', 'Fiesta', 2018, 7, '2023-06-05', '2023-06-12', 740),
+    (4, 'Peugeot', '208', 2021, 5, '2023-06-08', '2023-06-15', 900),
+    (5, 'BMW', 'Serie 3', 2022, 1, '2023-08-10', '2023-08-17', 300),
+    (6, 'Audi', 'A4', 2019, 9, '2023-06-12', '2023-06-19', 190),
+    (7, 'Mercedes', 'Clase C', 2021, 2, '2023-05-14', '2023-05-21', 350),
+    (8, 'Honda', 'Civic', 2020, 6, '2023-02-16', '2023-02-23', 180),
+    (9, 'Nissan', 'Qashqai', 2020, 4, '2023-03-18', '2023-03-25', 470),
+    (10, 'Peugeot', '308', 2018, 3, '2023-01-20', '2023-01-27', 350)
+]
+
+
+#### Ejercicio 85
+
+datos_clientes = [
+    (1, 'Julien Dupont', '12 Rue de Paris, París', 'julien.dupont@ejemplo.com', '1981-01-25', '2000-03-22', 130, 'M', 'Ingeniero', 'Francia'),
+    (2, 'Marie Leclerc', '34 Avenue de Lyon, Lyon', 'marie.leclerc@ejemplo.com', '1992-05-22', '2015-02-21', 75, 'F', 'Médico', 'Francia'),
+    (3, 'Paul Lebas', '56 Boulevard de Nice, Nice', 'paul.lebas@ejemplo.com', '1981-03-29', '2001-01-15', 105, 'M', 'Abogado', 'Francia'),
+    (4, 'Sophie Martin', '78 Rue de marseille, Marseille', 'sophie.martin@ejemplo.com', '1991-05-03', '2010-08-30', 90, 'F', 'Arquitecta', 'Francia'),
+    (5, 'Jack Steven', '90 Avenue de California, California', 'jack.steven@ejemplo.com', '1978-12-07', '2000-02-21', 210, 'M', 'Profesor', 'Estados Unidos'),
+    (6, 'Julietta Lefevre', '23 Rue de Lille, Lille', 'julie.lefevre@ejemplo.com', '1975-11-11', '1998-01-30', 180, 'F', 'Periodista', 'Italia'),
+    (7, 'Michael Piette', '67 Boulevard de Londres, Londres', 'michael.piette@ejemplo.com', '1979-03-18', '1999-09-30', 240, 'M', 'Jefe de Proyecto', 'Inglaterra'),
+    (8, 'Chloé Martinez', '89 Rue de Madrid, Madrid', 'chloe.martinez@ejemplo.com', '1995-06-10', '2014-04-25', 30, 'F', 'Estudiante', 'España'),
+    (9, 'Laurent Corentin', '45 Avenue de Ginebra, Ginebra', 'laurent.corentin@ejemplo.com', '1969-08-14', '1989-02-01', 150, 'M', 'Consultor', 'Suiza'),
+    (10, 'Emma Richard', '56 Rue de Bruselas, Bruselas', 'emma.richard@ejemplo.com', '1982-10-02', '2005-08-03', None, 'F', 'Farmacéutica', 'Bélgica'),
+    (11, 'Corentin Dunord', '96 Rue de Lille, Lille', 'corentin.dunord@ejemplo.com', '1982-10-02', '2014-07-25', None, 'F', 'Farmacéutica', 'Francia')
+]
+
+
+#### Ejercicio 86
+
+datos_clientes = [
+    ('c101', 'Julien', 'París'),
+    ('c201', 'Sophie', 'Rennes'),
+    ('c301', 'Caroline', 'Lyon'),
+    ('c401', 'Martin', 'Estrasburgo')
+]
+
+datos_productos = [
+    (1, 'Crema', 22.5),
+    (2, 'Pasta', 1.5),
+    (3, 'Café', 3),
+    (4, 'Detergente', 8.29),
+    (5, 'Chocolate negro', 9.3),
+    (6, 'Arroz', 5.6)
+]
+
+datos_facturas = [
+    ('f101', '2023-02-15', 'c301'),
+    ('f201', '2023-03-01', 'c101'),
+    ('f301', '2023-03-19', 'c201'),
+    ('f401', '2023-01-28', 'c301'),
+    ('f501', '2023-05-30', 'c101')
+]
+
+datos_lineas_facturas = [
+    ('f101', 1, 10),
+    ('f101', 2, 7),
+    ('f101', 3, 5),
+    ('f201', 4, 10),
+    ('f201', 5, 20),
+    ('f301', 6, 15),
+    ('f301', 3, 3),
+    ('f401', 5, 4),
+    ('f501', 3, None)
+]
