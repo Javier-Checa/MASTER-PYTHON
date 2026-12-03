@@ -5,6 +5,10 @@
 {% block content %}
 
 <h1 class="title">Página de mi sitio web</h1>
-<p>{{ "Creada por Javier Checa"}}</p>
+<p>{{ "Creada por Javier Checa" }}</p>
+
+<p>{{ texto|default:"Texto por defecto" }}</p>
+
+<p>{{ lista|third }}</p>
 
 {% endblock %}

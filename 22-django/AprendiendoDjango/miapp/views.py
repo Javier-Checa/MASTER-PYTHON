@@ -84,7 +84,10 @@ def pagina(request, redirigir=0):
     if redirigir == 1:
         return redirect('contacto', nombre="Javier", apellidos="Checa")
     
-    return render(request, "pagina.html")
+    return render(request, "pagina.html", {
+        'texto' : 'Este es mi texto enviado desde la vista',
+        'lista' : ['uno', 'dos', 'tres', 'cuatro', 'cinco']
+        })
     
 def contacto(request, nombre="", apellidos=""):
     html = ""
