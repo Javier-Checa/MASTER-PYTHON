@@ -19,4 +19,8 @@
 
 <p>{{"<h1>Texto de</h1> <b>Pruebas</b>"|striptags|wordcount}}</p>
 
+{% load filters %}
+
+{{" Javier Checa Web"|saludo|safe}}
+
 {% endblock %}
