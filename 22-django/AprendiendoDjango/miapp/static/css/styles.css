@@ -21,7 +21,7 @@
 
 
 body{
-    background-color: #E6D6F5;
+    background-color: #d4ebc8;
 }
 
 /*Estilos del cabecera*/
@@ -136,7 +136,7 @@ nav ul li a:hover{
 .box{
     width: 95%;
     min-height: 930px;
-    background-color: #ddd0e9;
+    background-color: #92c78c;
     border: 1px solid #ddd;
     border-radius: 10px;
     box-shadow: 0px 0px 8px #ccc;
