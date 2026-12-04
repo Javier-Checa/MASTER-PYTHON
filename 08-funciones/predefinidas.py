@@ -26,6 +26,9 @@ frase = "   mi contenido tiene muchos espacios al principio y al final   "
 print(frase)
 print(frase.strip())
 
+frase.upper
+print(frase.upper())  # Convertir a mayúsculas
+
 # Eliminar variables
 year = 2026
 print(year)
