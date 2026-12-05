@@ -100,11 +100,11 @@ def contacto(request, nombre="", apellidos=""):
     return HttpResponse(layout + f"<h2>Contacto</h2>" + html)
 
 
-def crear_articulo(request):
+def crear_articulo(request, title, content, public):
     articulo = Article(
-        title="Radio bluetooth Sony Alveo SRS-XB13",    
-        content="Radio con bluetooth Sony Alveo SRS-XB13, con sonido potente y batería de larga duración.",
-        public=True
+        title = title,
+        content = content,
+        public = public
     )
 
     articulo.save()
