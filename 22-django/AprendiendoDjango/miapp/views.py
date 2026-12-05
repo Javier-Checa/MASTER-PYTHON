@@ -1,4 +1,5 @@
 from django.shortcuts import render, HttpResponse, redirect
+from miapp.models import Article
 
 # Crea tu vista aquí.
 # MVC = Modelo Vista Controlador -> Acciones (métodos)
@@ -97,3 +98,15 @@ def contacto(request, nombre="", apellidos=""):
         html += f"<h3><strong>{nombre} {apellidos}</strong></h3>"
      
     return HttpResponse(layout + f"<h2>Contacto</h2>" + html)
+
+
+def crear_articulo(request):
+    articulo = Article(
+        title="Radio bluetooth Sony Alveo SRS-XB13",    
+        content="Radio con bluetooth Sony Alveo SRS-XB13, con sonido potente y batería de larga duración.",
+        public=True
+    )
+
+    articulo.save()
+    
+    return HttpResponse("Artículo creado: ")
