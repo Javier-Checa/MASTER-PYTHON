@@ -114,4 +114,6 @@ def crear_articulo(request, title, content, public):
 
 def articulo(request):
 
-    return HttpResponse(f"Artículo: ")
+    articulo = Article.objects.get(title="Pantalla IPS 32 pulgadas", public=False)
+
+    return HttpResponse(f"Artículo: <br/>{articulo.id}. {articulo.title}") 
