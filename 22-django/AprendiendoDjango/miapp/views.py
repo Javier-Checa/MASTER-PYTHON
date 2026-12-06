@@ -117,7 +117,7 @@ def articulo(request):
     try:
         articulo = Article.objects.get(title="Pantalla IPS 32 pulgadas", public=False)
         response = f"Artículo: <br/>{articulo.id}. {articulo.title}"
-    except Article.DoesNotExist:
+    except:
         response = "<h3>Artículo no encontrado</h3>"
 
     return HttpResponse()   
