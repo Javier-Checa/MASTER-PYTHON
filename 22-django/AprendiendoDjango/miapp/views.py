@@ -110,3 +110,8 @@ def crear_articulo(request, title, content, public):
     articulo.save()
     
     return HttpResponse(f"Artículo creado: {articulo.title} - {articulo.content}")
+
+
+def articulo(request):
+
+    return HttpResponse(f"Artículo: ")
