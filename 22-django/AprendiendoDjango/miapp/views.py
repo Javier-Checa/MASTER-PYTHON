@@ -115,10 +115,11 @@ def crear_articulo(request, title, content, public):
 def articulo(request):
 
     try:
-        articulo = Article.objects.get(title="Pantalla IPS 32 pulgadas", public=False)
-        response = f"Artículo: <br/>{articulo.id}. {articulo.title}"
+        articulo = Article.objects.get(title="Pantalla IPS 32 pulgadas", public=True)
+        response = f"<h3>Artículo: <br/>{articulo.id}. {articulo.title}</h3>"
+    
     except:
         response = "<h3>Artículo no encontrado</h3>"
 
-    return HttpResponse()   
+    return HttpResponse(response)   
 
