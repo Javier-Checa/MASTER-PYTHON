@@ -19,7 +19,7 @@ def extraccionInfo(*archivos, salidaRuta):
             numeros_tel = re.findall(num_reg, contenido)
             correo_electronico = re.findall(mail_reg, contenido)
             # los datos extraídos del archivo recorrido
-            extraccion = numeros_tel + correo_electronico
+            extraccion = (numeros_tel + correo_electronico)
             # agregar la extracción a la lista de resultados
             resultados.extend(extraccion)
     
