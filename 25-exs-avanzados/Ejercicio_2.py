@@ -16,14 +16,14 @@ def extraccionInfo(*archivos, salidaRuta):
             ## contenido del archivo de texto
             contenido = a.read()
             # encontrar todos los números de teléfono y los correos electrónicos
-        """    
+         
             numeros_tel = re.findall(num_reg, contenido)
             correo_electronico = re.findall(mail_reg, contenido)
             # los datos extraídos del archivo recorrido
             extraccion = numeros_tel + correo_electronico
             # agregar la extracción a la lista de resultados
             resultados.extend(extraccion)
-        """
+
     
     # Escritura de los resultados en el archivo de salida
     with open(salidaRuta, 'w', encoding='utf-8') as archivo_final:
