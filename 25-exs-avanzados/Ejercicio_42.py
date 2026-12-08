@@ -46,3 +46,19 @@ L3 = [-1, -5, ('a', 9), 8, 10]
 print(ordenarMultNivelLista(L1))  # [8, [3, 11], 1, (0, -4), -1]
 print(ordenarMultNivelLista(L2))  # [5, (0, 1, 2), 0, [-2, [1, 3, 8]]]
 print(ordenarMultNivelLista(L3))  # La lista ingresada no debe contener cadenas de caracteres.
+
+
+
+
+
+
+
+
+# Pruebas de verificación
+L1 = [8, 1, -1, [3, 11], (0, -4)]
+L2 = [0, [-2, [1, 3, 8]], (0, 1, 2), 5]
+L3 = [-1, -5, ('a', 9), 8, 10]
+
+print(ordenarMultNivelLista(L1))  # [8, [3, 11], 1, (0, -4), -1]
+print(ordenarMultNivelLista(L2))  # [5, (0, 1, 2), 0, [-2, [1, 3, 8]]]
+print(ordenarMultNivelLista(L3))  # La lista ingresada no debe contener cadenas de caracteres.
