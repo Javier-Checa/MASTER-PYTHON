@@ -41,23 +41,3 @@ t_valores, y_valores = metodo_euler(f, y0, t0, h, n_pasos)
 # Mostramos los valores
 for t, y in zip(t_valores, y_valores): 
     print(f"t = {t:.2f}, y = {y:.4f}") 
-
-
-
-
-
-
-
-# Parámetros
-y0 = 1       # Condición inicial para y
-t0 = 0       # Punto inicial para t
-h = 0.1      # Paso de tiempo para la aproximación de Euler
-n_pasos = 10  # Número de pasos de tiempo a calcular
-
-# Resolución de la ecuación diferencial
-# Llamamos al método de Euler para resolver la ecuación diferencial
-t_valores, y_valores = metodo_euler(f, y0, t0, h, n_pasos)  
-
-# Mostramos los valores
-for t, y in zip(t_valores, y_valores): 
-    print(f"t = {t:.2f}, y = {y:.4f}") 
