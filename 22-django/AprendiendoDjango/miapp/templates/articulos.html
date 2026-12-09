@@ -6,5 +6,12 @@
 
 <h1 class="title">Listado de artículos</h1>
 
+    <ul>
+        {% for articulo in articulos %}
+            <li>{{ articulo.id }}. {{ articulo.title }}</li>
+            <hr/>
+        {% endfor %}
+    </ul>
+    
 
 {% endblock %}

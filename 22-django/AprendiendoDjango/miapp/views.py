@@ -140,6 +140,8 @@ def articulos(request):
 
     articulos = Article.objects.all()
 
+    # return HttpResponse(articulos)   
+
     return render(request, "articulos.html", {
         'articulos' : articulos
     })
