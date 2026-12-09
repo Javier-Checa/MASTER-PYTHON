@@ -133,4 +133,4 @@ def editar_articulo(request, id):
 
     articulo.save()
 
-    return HttpResponse(f"Artículo actualizado: {articulo.title} - {articulo.content}")
+    return HttpResponse(f"Artículo {articulo.id} actualizado: {articulo.title} - {articulo.content}")
