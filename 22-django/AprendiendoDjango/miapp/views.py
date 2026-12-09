@@ -130,5 +130,7 @@ def editar_articulo(request, id):
     articulo.title = "Muñeco Batman 25 cm"
     articulo.content = "Reproducción del personaje de Batman en tamaño de 25 cm, articulado y con detalles realistas."
     articulo.public = True
-    
+
     articulo.save()
+
+    return HttpResponse(f"Artículo actualizado: {articulo.title} - {articulo.content}")
