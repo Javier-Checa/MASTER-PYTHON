@@ -128,7 +128,7 @@ def editar_articulo(request, id):
     articulo = Article.objects.get(pk=id)
 
     articulo.title = "Muñeco Batman 25 cm"
-    articulo.content = "Reproducción del personaje de Batman en tamaño de 25 cm, articulado y con detalles realistas."
+    articulo.content = "Reproducción de Batman en tamaño de 25 cm articulado"
     articulo.public = True
 
     articulo.save()

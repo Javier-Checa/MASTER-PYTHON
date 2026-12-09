@@ -33,5 +33,5 @@ urlpatterns = [
     path('contacto/<str:nombre>/<str:apellidos>', views.contacto, name="contacto"),
     path('crear-articulo/<str:title>/<str:content>/<str:public>', views.crear_articulo, name="crear_articulo"),
     path('articulo/', views.articulo, name="articulo"),
-    path('editar-articulo/<int:id>', views.editar_articulo, name="editar_articulo"),
+    path('editar-articulo/<int:id>', views.editar_articulo),
 ]
