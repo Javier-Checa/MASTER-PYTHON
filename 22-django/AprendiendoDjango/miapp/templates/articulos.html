@@ -8,8 +8,9 @@
 
     <ul>
         {% for articulo in articulos %}
-            <li>{{ articulo.id }}. {{ articulo.title }}</li>
-            <hr/>
+            <h4>{{ articulo.id }}. {{ articulo.title }}</h4>
+            <p>{{ articulo.content }}</p>
+            <br/>
         {% endfor %}
     </ul>
     

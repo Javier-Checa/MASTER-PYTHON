@@ -65,6 +65,7 @@ def index(request):
         'years' : hasta
     })
 
+
 def tictactoe(request):
     # Ruta absoluta de tu archivo HTML del juego
     ruta_archivo = r"c:/wamp64/www/master-python/34-tictactoe/tres_en_raya_interactivo.html"
@@ -79,7 +80,8 @@ def tictactoe(request):
 
 def hola_mundo(request):
     return render(request, "hola_mundo.html")
-    
+
+
 def pagina(request, redirigir=0):
     
     if redirigir == 1:
@@ -89,7 +91,8 @@ def pagina(request, redirigir=0):
         'texto' : 'Este es mi texto enviado desde la vista',
         'lista' : ['uno', 'dos', 'tres', 'cuatro', 'cinco']
         })
-    
+
+
 def contacto(request, nombre="", apellidos=""):
     html = ""
     
@@ -123,6 +126,7 @@ def articulo(request):
 
     return HttpResponse(response)   
 
+
 def editar_articulo(request, id):
 
     articulo = Article.objects.get(pk=id)
@@ -138,10 +142,19 @@ def editar_articulo(request, id):
 
 def articulos(request):
 
-    articulos = Article.objects.order_by('id')[1:5]
+    articulos = Article.objects.all()
 
     # return HttpResponse(articulos)   
 
     return render(request, "articulos.html", {
         'articulos' : articulos
     })
+
+
+def borrar_articulo(request, id):
+
+    articulo = Article.objects.get(pk=id)
+
+    articulo.delete()
+
+    return redirect('articulos')
