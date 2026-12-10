@@ -138,7 +138,7 @@ def editar_articulo(request, id):
 
 def articulos(request):
 
-    articulos = Article.objects.all()
+    articulos = Article.objects.order_by('id')
 
     # return HttpResponse(articulos)   
 
