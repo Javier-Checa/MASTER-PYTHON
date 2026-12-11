@@ -144,7 +144,7 @@ def articulos(request):
 
     articulos = Article.objects.all()
 
-    articulos = Article.objects.filter(title__contains="Muñeco").order_by('id')
+    articulos = Article.objects.filter(id__gt=2)
 
     return render(request, "articulos.html", {
         'articulos' : articulos
