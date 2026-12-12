@@ -148,7 +148,9 @@ def articulos(request):
 
     articulos = Article.objects.filter(
                                     title="Articulo"
-
+                                    
+                    ).exclude(
+                                    public=False
                     )
 
 

@@ -11,6 +11,13 @@
             <br/>
             <h4>{{ articulo.id }}. {{ articulo.title }}</h4>
             <span>Publicado el {{ articulo.created_at }}</span>
+           
+            {% if articulo.public %}
+                <strong>Publicado</strong>
+            {% else %}
+                <strong>No publicado</strong>
+            {% endif %}
+
             <p>{{ articulo.content }}</p>
             <a href="{% url 'borrar' id=articulo.id %}">Eliminar artículo</a>
             <br/>
