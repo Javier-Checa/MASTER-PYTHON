@@ -1,5 +1,6 @@
 from django.shortcuts import render, HttpResponse, redirect
 from miapp.models import Article
+from django.db.models import Q
 
 # Crea tu vista aquí.
 # MVC = Modelo Vista Controlador -> Acciones (métodos)
@@ -145,6 +146,10 @@ def articulos(request):
     articulos = Article.objects.all()
 
     articulos = Article.objects.filter(id__gte=3, title__contains="art").order_by('id')
+
+    articulos = Article.objects.filter(
+        Q(title__contains="2") | Q(content__contains="3")
+            )
 
     """ articulos = Article.objects.filter(
                                     title="Articulo"  
