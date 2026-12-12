@@ -144,16 +144,16 @@ def articulos(request):
 
     articulos = Article.objects.all()
 
-    # articulos = Article.objects.filter(id__gte=3, title__contains="art").order_by('id')
+    articulos = Article.objects.filter(id__gte=3, title__contains="art").order_by('id')
 
     """ articulos = Article.objects.filter(
                                     title="Articulo"  
                                 ).exclude(
                                     public=True
                                 )
-    """
+    
     articulos = Article.objects.raw("SELECT * FROM miapp_article WHERE title='Articulo' AND public=1")
-
+    """
     return render(request, "articulos.html", {
         'articulos' : articulos
     })
