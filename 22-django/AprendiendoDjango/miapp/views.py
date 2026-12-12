@@ -151,9 +151,9 @@ def articulos(request):
                                 ).exclude(
                                     public=True
                                 )
-    
-    articulos = Article.objects.raw("SELECT * FROM miapp_article WHERE title='Articulo' AND public=1")
     """
+    articulos = Article.objects.raw("SELECT * FROM miapp_article WHERE title='Articulo' AND public=1")
+
     return render(request, "articulos.html", {
         'articulos' : articulos
     })
