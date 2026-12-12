@@ -148,7 +148,7 @@ def articulos(request):
     articulos = Article.objects.filter(id__gte=3, title__contains="art").order_by('id')
 
     articulos = Article.objects.filter(
-        Q(title__contains="2") | Q(content__contains="3")
+        Q(title__contains="2") | Q(public=True)
             )
 
     """ articulos = Article.objects.filter(
