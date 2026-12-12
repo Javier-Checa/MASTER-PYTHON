@@ -150,7 +150,7 @@ def articulos(request):
                                     title="Articulo"
                                     
                     ).exclude(
-                                    public=False
+                                    public=True
                     )
 
 
