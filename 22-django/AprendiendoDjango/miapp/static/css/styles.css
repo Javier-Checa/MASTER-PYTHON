@@ -175,6 +175,19 @@ nav ul li a:hover{
     padding: 5px;
 }
 
+.box form input[type="submit"],
+.box form input[type="button"],
+.box form button{
+    padding: 10px;
+    margin-top: 5px;
+    background-color: #10744c;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
 .title{
     font-size: 36px;
     color: #233223;
