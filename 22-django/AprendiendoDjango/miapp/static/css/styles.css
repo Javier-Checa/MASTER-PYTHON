@@ -144,6 +144,24 @@ nav ul li a:hover{
     margin: 0px auto;
 }
 
+
+.box form{
+    width: 40%;
+}
+
+
+.box form input,
+.box form label{
+    display: block;
+}
+
+
+.box form input[type="text"],
+.box form textarea{
+    width: 100%;
+}
+
+
 .title{
     font-size: 36px;
     color: #233223;
