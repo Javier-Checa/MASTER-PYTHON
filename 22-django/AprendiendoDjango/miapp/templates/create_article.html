@@ -10,9 +10,17 @@
     {% csrf_token %}
     <label for="title">Título:</label>
     <input type="text" name="title" placeholder="Título del artículo" />
+
     <label for="content">Contenido:</label>
     <textarea name="content" placeholder="Contenido del artículo"></textarea>
-    <input type="submit" value="Enviar" />
+
+    <label for="public">¿Es público?</label>
+    <select name="public">
+        <option value="1">Sí</option>
+        <option value="0">No</option>
+    </select>
+
+    <input type="submit" value="Guardar" />
 
 
 {% endblock %}
