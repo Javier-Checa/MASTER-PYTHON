@@ -8,4 +8,4 @@ class FormArticle(forms.Form):
 
     content = forms.Textarea(
         label="Contenido"
-        )
+    )
