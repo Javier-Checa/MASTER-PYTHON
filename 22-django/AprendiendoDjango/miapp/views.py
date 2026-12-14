@@ -117,13 +117,27 @@ def crear_articulo(request, title, content, public):
 
 
 def save_article(request):
-    articulo = Article(
-        title = title,
-        content = content,
-        public = public
-    )
-    articulo.save()
-    return HttpResponse(f"Artículo creado: {articulo.title} - {articulo.content}")
+    
+    if request.method == 'GET':
+
+        title = request.GET['title']
+        content = request.GET['content'] 
+        public = request.GET['public']
+
+        articulo = Article(
+            title = title,
+            content = content,
+            public = public
+            )
+        articulo.save()
+
+        return HttpResponse(f"Artículo creado: {articulo.title} - {articulo.content}")
+    
+    else:
+        return HttpResponse("<h2>No se ha podido crear el artículo</h2>")
+
+
+
 
 
 def create_article(request):
@@ -163,13 +177,14 @@ def articulos(request):
 
     articulos = Article.objects.all()
 
+    """
     articulos = Article.objects.filter(id__gte=3, title__contains="art").order_by('id')
 
     articulos = Article.objects.filter(
         Q(title__contains="2") | Q(public=False)
             )
 
-    """ articulos = Article.objects.filter(
+     articulos = Article.objects.filter(
                                     title="Articulo"  
                                 ).exclude(
                                     public=True
