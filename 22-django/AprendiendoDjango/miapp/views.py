@@ -155,7 +155,6 @@ def create_full_article(request):
     })
 
 
-
 def articulo(request):
 
     try:

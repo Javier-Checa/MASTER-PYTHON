@@ -6,6 +6,7 @@ class FormArticle(forms.Form):
         label="Título"     
     )
 
-    content = forms.Textarea(
-        label="Contenido"
+    content = forms.CharField(
+        label="Contenido",
+        widget=forms.Textarea
     )
