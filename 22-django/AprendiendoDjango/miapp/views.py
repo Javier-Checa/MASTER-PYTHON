@@ -138,9 +138,6 @@ def save_article(request):
         return HttpResponse("<h2>No se ha podido crear el artículo</h2>")
 
 
-
-
-
 def create_article(request):
 
     return render(request, "create_article.html")
@@ -158,6 +155,14 @@ def create_full_article(request):
             title = data_form['title']
             content = data_form['content']
             public = data_form['public']
+
+            articulo = Article(
+                title = title,
+                content = content,
+                public = public
+            )
+
+            articulo.save()
 
             return HttpResponse(title + " - " + content + " - " + str(public))
 
