@@ -164,7 +164,8 @@ def create_full_article(request):
 
             articulo.save()
 
-            return HttpResponse(articulo.title + " - " + articulo.content + " - " + str(articulo.public))
+            return redirect('articulos')
+            # return HttpResponse(articulo.title + " - " + articulo.content + " - " + str(articulo.public))
 
     else:
        formulario = FormArticle()
