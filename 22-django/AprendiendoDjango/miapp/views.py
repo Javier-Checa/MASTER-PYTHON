@@ -148,7 +148,21 @@ def create_article(request):
 
 def create_full_article(request):
 
-    formulario = FormArticle()
+    if request.method == "POST":
+
+        formulario = FormArticle(request.POST)
+
+        if formulario.is_valid():
+            data_form = formulario.cleaned_data
+
+            title = data_form['title']
+            content = data_form['content']
+            public = data_form['public']
+
+            return HttpResponse(title + " - " + content + " - " + str(public))
+
+    else:
+       formulario = FormArticle()
 
     return render(request, "create_full_article.html", {
         'form' : formulario
