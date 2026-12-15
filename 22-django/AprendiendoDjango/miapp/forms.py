@@ -10,3 +10,14 @@ class FormArticle(forms.Form):
         label="Contenido",
         widget=forms.Textarea
     )
+
+    public_options = [
+        (0, "No"),
+        (1, "Sí")
+    ]
+    
+    
+    public = forms.TypedChoiceField(
+        label = "¿Publicado?",
+        choices = public_options
+    )
