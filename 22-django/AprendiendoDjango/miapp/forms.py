@@ -14,8 +14,8 @@ class FormArticle(forms.Form):
             }
         ),
         validators=[
-            validators.MinLengthValidator(5, "El título es demasiado corto"),
-            validators.RegexValidator(r'^[A-Za-z0-9ñÑáéíóúÁÉÍÓÚ ]+$', "El título contiene caracteres no permitidos", "invalid_title")
+            validators.MinLengthValidator(6, "El título es demasiado corto"),
+            validators.RegexValidator(r'^[A-Za-z0-9ñÑáéíóúÁÉÍÓÚ&% ]+$', "El título contiene caracteres no permitidos", "invalid_title")
         ]
 
     )
