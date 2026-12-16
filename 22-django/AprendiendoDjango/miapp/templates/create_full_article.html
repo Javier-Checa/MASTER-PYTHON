@@ -6,6 +6,15 @@
 
 <h1 class="title">Formularios en Django</h1>
 
+
+{% if form.errors %}
+    <div class="alert alert-danger">
+        <strong class="rojo">
+            Hay errores en el Formulario
+        </strong>
+    </div>
+{% endif %}
+
 <form action="" method="POST">
 
     {% csrf_token %}
