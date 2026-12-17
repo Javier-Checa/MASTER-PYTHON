@@ -193,6 +193,20 @@ nav ul li a:hover{
     text-shadow: 0px 0px 3px #357035;
 }
 
+.message{
+    width: 40%;
+    margin: 0px auto;
+    background-color: #045434;
+    color: #b8b2e0;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px #012701;
+}
+
+
+
 .title{
     font-size: 36px;
     color: #233223;
