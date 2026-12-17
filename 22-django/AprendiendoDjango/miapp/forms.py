@@ -22,7 +22,8 @@ class FormArticle(forms.Form):
 
     content = forms.CharField(
         label="Contenido",
-        widget=forms.Textarea
+        widget=forms.Textarea,
+        validators=[validators.MaxLengthValidator(25, "El contenido es demasiado largo")]
     )
 
     content.widget.attrs.update({
