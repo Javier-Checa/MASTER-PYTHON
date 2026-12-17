@@ -166,7 +166,7 @@ def create_full_article(request):
             articulo.save()
 
             # Crear mensaje flash (sesión que sólo se muestra una vez)
-            messages.success(request, f"Artículo creado: {articulo.title}")
+            messages.success(request, f"Artículo creado: {articulo.id} - {articulo.title}")
 
             return redirect('articulos')
             # return HttpResponse(articulo.title + " - " + articulo.content + " - " + str(articulo.public))
