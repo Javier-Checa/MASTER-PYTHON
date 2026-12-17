@@ -2,6 +2,7 @@ from django.shortcuts import render, HttpResponse, redirect
 from miapp.models import Article
 from django.db.models import Q
 from miapp.forms import FormArticle
+from django.contrib import messages
 
 # Crea tu vista aquí.
 # MVC = Modelo Vista Controlador -> Acciones (métodos)
@@ -163,6 +164,9 @@ def create_full_article(request):
             )
 
             articulo.save()
+
+            # Crear mensaje flash (sesión que sólo se muestra una vez)
+            messages.success(request, f"Artículo creado: {articulo.title}")
 
             return redirect('articulos')
             # return HttpResponse(articulo.title + " - " + articulo.content + " - " + str(articulo.public))
