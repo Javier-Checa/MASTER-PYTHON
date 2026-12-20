@@ -13,7 +13,7 @@ class Article(models.Model):
     class Meta:
         verbose_name = "Artículo"
         verbose_name_plural = "Artículos"
-        ordering = ['id']
+        ordering = ['created_at']
 
 
 class Category(models.Model):
@@ -24,3 +24,4 @@ class Category(models.Model):
     class Meta:
         verbose_name = "Categoría"
         verbose_name_plural = "Categorías"
+        ordering = ['created_at']
