@@ -17,8 +17,8 @@ class Article(models.Model):
 
 
 class Category(models.Model):
-    name = models.CharField(max_length=110)
-    description = models.CharField(max_length=250)
+    name = models.CharField(max_length=110, verbose_name="Nombre")
+    description = models.CharField(max_length=250, verbose_name="Descripción")
     created_at = models.DateTimeField()
 
     class Meta:
