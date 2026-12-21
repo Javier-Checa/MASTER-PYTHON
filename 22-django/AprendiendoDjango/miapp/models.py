@@ -16,7 +16,13 @@ class Article(models.Model):
         ordering = ['id']
 
     def __str__(self):
-            return f"{self.id} - {self.title} creado el {self.created_at} (Publicado: {self.public})"
+
+            if self.public:
+                public = "(publicado)"
+            else:
+                public = "(privado)"
+
+            return f"{self.id} - {self.title} - {public}"
 
 
 class Category(models.Model):
