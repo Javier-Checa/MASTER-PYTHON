@@ -15,6 +15,9 @@ class Article(models.Model):
         verbose_name_plural = "Artículos"
         ordering = ['id']
 
+    def __str__(self):
+            return f"{self.id} - {self.title} creado el {self.created_at} (Publicado: {self.public})"
+
 
 class Category(models.Model):
     name = models.CharField(max_length=110, verbose_name="Nombre")
