@@ -7,8 +7,8 @@ class Article(models.Model):
     content = models.TextField(verbose_name="Contenido")
     image = models.ImageField(default='null', verbose_name="Imagen")
     public = models.BooleanField(verbose_name="¿Publicado?")
-    created_at = models.DateTimeField(auto_now_add=True, verbose_name="Fecha de creación: ")
-    updated_at = models.DateTimeField(auto_now=True, verbose_name="Fecha de actualización: ")
+    created_at = models.DateTimeField(auto_now_add=True, verbose_name="Fecha de creación")
+    updated_at = models.DateTimeField(auto_now=True, verbose_name="Fecha de actualización")
 
     class Meta:
         verbose_name = "Artículo"
