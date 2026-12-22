@@ -212,6 +212,26 @@ nav ul li a:hover{
     margin-top: 5px;
 }
 
+.article-item{
+    margin-right: 10px;
+    margin-left: 10px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    clear: both;
+    border-radius:5px;
+}
+
+.article-item .image{
+    width: 400px;
+    height: 300px;
+    float:left;
+    overflow:hidden;
+
+
+}
+
 footer{
     width: 1200px;
     background-color: #0e2c14;
