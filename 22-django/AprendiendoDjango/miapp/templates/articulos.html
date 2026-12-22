@@ -14,18 +14,16 @@
     {% endfor %}
 {% endif %}    
 
-    <ul>
         {% for articulo in articulos %}
             
-
+            <article class="article-item">
                 
                 {% if articulo.image != 'null' and articulo.image|length >= 1 %}
 
                     <img src="{{articulo.image.url}}"
 
                 {% endif %}
-
-                <br/>        
+     
 
                 <h4>{{ articulo.id }}. {{ articulo.title }}</h4>
                 <span>Publicado el {{ articulo.created_at }}</span>
@@ -38,12 +36,12 @@
 
                 <p>{{ articulo.content }}</p>
                 <a href="{% url 'borrar' id=articulo.id %}">Eliminar artículo</a>
-                <br/>
-                <br/>                
-                <br/>
+
+            
+            </article>
 
         {% endfor %}
-    </ul>
+
     
 
 {% endblock %}
