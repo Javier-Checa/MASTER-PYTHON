@@ -20,10 +20,11 @@
                 
                 {% if articulo.image != 'null' and articulo.image|length >= 1 %}
 
-                    <img src="{{articulo.image.url}}"
+                    <img src="{{articulo.image.url}}">
 
                 {% endif %}
      
+                <br/>    
 
                 <h4>{{ articulo.id }}. {{ articulo.title }}</h4>
                 <span>Publicado el {{ articulo.created_at }}</span>
