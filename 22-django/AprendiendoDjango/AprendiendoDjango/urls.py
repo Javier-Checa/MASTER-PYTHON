@@ -42,6 +42,8 @@ urlpatterns = [
     path('create-full-article/', views.create_full_article, name="create_full"),
 ]
 
+
+
 # Configuración para cargar archivos media en Django
 if settings.DEBUG:
     from django.conf.urls.static import static

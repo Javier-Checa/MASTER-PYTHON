@@ -7,3 +7,9 @@ class ArticleAdmin(admin.ModelAdmin):
 
 admin.site.register(Article, ArticleAdmin)
 admin.site.register(Category)
+
+# Configurar el título del panel
+title = "MASTER EN PYTHON - Hecho por Javier Checa"
+admin.site.site_header = title
+admin.site.site_title = title
+admin.site.index_title = "Panel de Gestión"
