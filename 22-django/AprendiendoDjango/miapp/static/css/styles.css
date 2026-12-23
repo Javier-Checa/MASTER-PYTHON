@@ -19,6 +19,11 @@
     margin-bottom: 10px;
 }
 
+.clearfix{
+    clear:both;
+    float:none;
+}
+
 
 body{
     background-color: #d4ebc8;
@@ -213,19 +218,32 @@ nav ul li a:hover{
 }
 
 .article-item{
-    margin-bottom: 20px;
-    margin-top: 20px;
-    padding: 15px;
-    border-bottom: 1px solid #eee;
+    margin-bottom: 5px;
+    margin-top: 5px;
+    padding: 3px;
+    border-bottom: 0px solid #044924;
     clear: both;
 }
 
 .article-item .image{
-    width: 400px;
-    height: 300px;
+    margin-right: 2%;
+    width: 250px;
+    height: 200px;
     float:left;
     overflow:hidden;
 }
+
+.article-item .image img{
+    width: 250px;
+    border-radius: 25px;
+}
+
+.article-item .data{
+    padding: 15px;
+    padding-top: 0px;
+    margin-left: 5%;
+}
+
 
 footer{
     width: 1200px;
