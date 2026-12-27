@@ -1,0 +1,70 @@
+{% load static %}
+
+<!doctype html>
+<html lang="es">
+  
+  <head>
+    <meta charset="UTF-8" />
+    <title>{% block title %}
+        <!--Título de cada página-->
+        {% endblock %}
+        | Javier Checa
+    </title>
+
+    {% load filters %}
+    {% load static %}
+
+    <link rel="stylesheet" type="text/css" href="{% static 'css/styles.css' %}" />
+  </head>
+
+  <body>
+
+    <!-- Cabecera de la página -->
+
+    <header>
+        <div id="logotipo">
+        <!-- Logo de la página -->
+        <img src="{% static 'images/logo.png' %}" alt="Logo de la página" />
+        <h1>Proyecto con Django</h1>
+
+      </div>
+    </header>
+
+    <nav>
+      <ul>
+        <li>
+          <a href="{% url 'index' %}">Inicio</a>
+        </li> 
+        <li>
+          <a href="{% url 'about' %}">Sobre nosotros</a>
+        </li>  
+      </ul>
+    </nav>
+
+    <div class="barra">
+      <span class= "esquina-izquierda"></span>
+      <span class= "relleno-barra"></span>
+      <span class= "esquina-derecha"></span>
+    </div>
+
+    <div id="content">
+
+      <div class="box">
+          {% block content %}
+              <!--Código que viene de templates-->  
+              <strong>Contenido del bloque original!!!</strong>  
+          {% endblock %}
+      </div>
+
+    </div>
+
+    
+    <footer>
+      <p>Master en Python  &copy; Javier Checa Web</p>
+      <p>Creado por Javier Checa</p>
+      <p> Fecha: {% now "d/m/Y" %}</p>
+    </footer>
+
+
+  </body>
+</html>

@@ -1,0 +1,259 @@
+/*Estilos generales*/
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family:  sans-serif, Arial, Helvetica;
+    text-decoration: none;
+}
+
+
+.box p, .box h2, .box h3, .box h4, .box h5, .box h6, .box ul{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+
+.box ul, .box ol{
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.clearfix{
+    clear:both;
+    float:none;
+}
+
+
+body{
+    background-color: #d4ebc8;
+}
+
+/*Estilos del cabecera*/
+header{
+    width: 1212px;
+    height: 140px;
+    background-color: #23282B;
+    color: #fff;
+    margin: 0px auto;
+}
+
+
+#logotipo{
+    width: 35%;
+    height: 130px;
+    margin: 0px auto;
+    padding-top: 10px;
+}
+
+#logotipo img{
+    display: block;
+    float: left;
+    width: 60px; 
+    margin-top: 20px;
+}
+
+
+#logotipo h1{
+    display: block;
+    float: left;
+    margin-top: 35px;
+    margin-left: 20px;
+    letter-spacing: 2px;
+    font-weight: lighter;
+    color: #2ba977;
+}
+
+/*Estilos barra de navegacion*/
+
+nav{
+    width: 1250px;
+    height: 40px;
+    margin: 0px auto;
+    background-color: #1B1E1F;
+    border: 1px solid #333333;
+    box-shadow: 0px 22px 22px #726a6a;
+}
+
+nav ul{
+    list-style: none;
+    text-decoration: none;
+}
+
+nav ul li{
+    line-height: 40px;
+    float: left;
+}
+
+nav ul li a{
+    display: block;
+    padding-left: 15px;
+    padding-right: 15px;
+    color: #c0cfd9;
+    font-size: 16px;
+}
+
+nav ul li a:hover{
+    background-color: #2ba977;
+    box-shadow: 0px 0px 8px #141212 inset;
+    color: #fff;
+    transition: all 300ms;
+}
+
+.barra{
+    width: 1250px;
+    margin: 0px auto;
+}
+
+.esquina-izquierda{
+    display: block;
+    border-left: 20px solid transparent;
+    border-top: 10px solid #2B2F30;
+    float: left;
+}
+
+.esquina-derecha{
+    display: block;
+    border-right: 20px solid transparent;
+    border-top: 10px solid #2B2F30;
+    float: right;
+}
+
+.relleno-barra{
+    display: block;
+    width: 1210px;
+    height: 10px;
+    background-color: #2B2F30;
+    float: left;
+}
+
+
+/* Estilos para el contenido principal */
+
+#content{
+    width: 1212px;
+    min-height: 930px;
+    margin: 0px auto;
+    margin-bottom: 30px;
+    margin-top: 40px;
+}
+
+.box{
+    width: 95%;
+    min-height: 930px;
+    background-color: #92c78c;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px #ccc;
+    padding: 20px;
+    margin: 0px auto;
+}
+
+
+.box form{
+    width: 40%;
+}
+
+
+.box form input,
+.box form label{
+    display: block;
+    padding: 5px;
+    padding-left: 0px;
+}
+
+
+.box form input[type="text"],
+.box form textarea{
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.box form input[type="text"],
+.box form textarea{
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.box form select{
+    width: 100px;
+    padding: 5px;
+}
+
+.box form input[type="submit"],
+.box form input[type="button"],
+.box form button{
+    padding: 10px;
+    margin-top: 5px;
+    background-color: #10744c;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.rojo{
+    color: #ff0000;
+    font-weight: bold;
+    text-shadow: 0px 0px 3px #dea139;
+}
+
+.message{
+    padding: 20px;
+    background-color: #370345;
+    color: #b8b2e0;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0px 0px 8px #012701;
+}
+
+
+
+.title{
+    font-size: 36px;
+    color: #233223;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+.article-item{
+    margin-bottom: 5px;
+    margin-top: 5px;
+    padding: 3px;
+    border-bottom: 0px solid #044924;
+    clear: both;
+}
+
+.article-item .image{
+    margin-right: 2%;
+    width: 250px;
+    height: 200px;
+    float:left;
+    overflow:hidden;
+}
+
+.article-item .image img{
+    width: 250px;
+    border-radius: 25px;
+}
+
+.article-item .data{
+    padding: 15px;
+    padding-top: 0px;
+    margin-left: 5%;
+}
+
+
+footer{
+    width: 1200px;
+    background-color: #0e2c14;
+    border: 1px solid #333333;
+    color: #fff;
+    margin: 0px auto;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    box-shadow: 0px 0px 22px #726a6a;
+}
