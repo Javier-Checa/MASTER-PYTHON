@@ -141,7 +141,7 @@ nav ul li a:hover{
 .box{
     width: 95%;
     min-height: 930px;
-    background-color: #92c78c;
+    background-color: #edc67c;
     border: 1px solid #ddd;
     border-radius: 10px;
     box-shadow: 0px 0px 8px #ccc;
@@ -185,7 +185,7 @@ nav ul li a:hover{
 .box form button{
     padding: 10px;
     margin-top: 5px;
-    background-color: #10744c;
+    background-color: #78d6ba;
     color: #fff;
     border: none;
     border-radius: 8px;
