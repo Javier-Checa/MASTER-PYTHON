@@ -8,10 +8,10 @@
         :root {
             --primary: #2b6cb0;
             --primary-hover: #2c5282;
-            --bg: #cadeaf;
-            --card-bg: #5bd0bc;
+            --bg: #f7fafc;
+            --card-bg: #ffffff;
             --text: #2d3748;
-            --border: #0d2b06;
+            --border: #e2e8f0;
             --danger: #e53e3e;
             --success: #38a169;
         }
@@ -22,9 +22,8 @@
         /* Sidebar Nav */
         nav { width: 240px; background-color: #1a202c; color: white; padding: 20px; display: flex; flex-direction: column; gap: 15px; }
         nav h2 { font-size: 1.2rem; margin-bottom: 20px; color: #63b3ed; text-align: center; }
-        nav button { background: none; border: none; color: #a0aec0; padding: 12px; text-align: left; font-size: 1rem; cursor: pointer; border-radius: 6px; transition: 0.2s; box-shadow: 0 4px 0 #111827; }
-        nav button.active, nav button:hover { background-color: #2d3748; color: white; box-shadow: 0 2px 0 #111827; transform: translateY(2px); }
-        nav button:active { box-shadow: none; transform: translateY(4px); }
+        nav button { background: none; border: none; color: #a0aec0; padding: 12px; text-align: left; font-size: 1rem; cursor: pointer; border-radius: 6px; transition: 0.2s; }
+        nav button.active, nav button:hover { background-color: #2d3748; color: white; }
 
         /* Main Content Area */
         main { flex: 1; padding: 30px; overflow-y: auto; }
@@ -39,15 +38,10 @@
         input, select, textarea { padding: 10px; border: 1px solid var(--border); border-radius: 6px; font-size: 0.95rem; width: 100%; }
         .full-width { grid-column: 1 / -1; }
         
-        button.btn { --button-shadow: #1a365d; background: var(--primary); color: white; border: none; padding: 10px 18px; border-radius: 6px; cursor: pointer; font-weight: 600; transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.2s; box-shadow: 0 5px 0 var(--button-shadow); transform: translateY(0); }
-        button.btn:hover { background: var(--primary-hover); box-shadow: 0 7px 0 var(--button-shadow); transform: translateY(-2px); }
-        button.btn:active { box-shadow: 0 1px 0 var(--button-shadow); transform: translateY(4px); }
-        button.btn-danger { --button-shadow: #9b2c2c; background: var(--danger); }
+        button.btn { background: var(--primary); color: white; border: none; padding: 10px 18px; border-radius: 6px; cursor: pointer; font-weight: 600; transition: 0.2s; }
+        button.btn:hover { background: var(--primary-hover); }
+        button.btn-danger { background: var(--danger); }
         button.btn-danger:hover { background: #c53030; }
-        button.btn-success { --button-shadow: #276749; background: var(--success); }
-        button.btn-success:hover { background: #2f855a; }
-        button.btn-purple { --button-shadow: #553c9a; background: #805ad5; }
-        button.btn-purple:hover { background: #6b46c1; }
 
         /* Tables */
         .table-container { background: var(--card-bg); border-radius: 8px; border: 1px solid var(--border); overflow-x: auto; }
@@ -104,7 +98,7 @@
                     <input type="text" id="cita-motivo" placeholder="Ej. Chequeo general, Dolor agudo...">
                 </div>
                 <div class="full-width">
-                    <button type="submit" class="btn btn-danger">Agendar Cita</button>
+                    <button type="submit" class="btn">Agendar Cita</button>
                     <button type="button" class="btn btn-danger" onclick="limpiarFormCita()" style="display:none;" id="btn-cancelar-cita">Cancelar Edición</button>
                 </div>
             </form>
@@ -148,7 +142,7 @@
                     <input type="email" id="paciente-email">
                 </div>
                 <div class="full-width">
-                    <button type="submit" class="btn btn-success">Guardar Paciente</button>
+                    <button type="submit" class="btn">Guardar Paciente</button>
                     <button type="button" class="btn btn-danger" onclick="limpiarFormPaciente()" style="display:none;" id="btn-cancelar-paciente">Cancelar Edición</button>
                 </div>
             </form>
@@ -191,7 +185,7 @@
                     <input type="email" id="medico-email">
                 </div>
                 <div class="full-width">
-                    <button type="submit" class="btn btn-purple">Guardar Médico</button>
+                    <button type="submit" class="btn">Guardar Médico</button>
                     <button type="button" class="btn btn-danger" onclick="limpiarFormMedico()" style="display:none;" id="btn-cancelar-medico">Cancelar Edición</button>
                 </div>
             </form>
