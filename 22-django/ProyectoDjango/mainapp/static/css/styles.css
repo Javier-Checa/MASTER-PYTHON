@@ -211,11 +211,33 @@ nav ul li a:hover{
 
 .title{
     font-size: 36px;
-    color: #233223;
+    color: #77270c;
     letter-spacing: 1px;
     margin-bottom: 10px;
     margin-top: 5px;
 }
+
+
+.date{
+    font-size: 14px;
+    color: #b88c25;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+
+.content{
+    line-height: 30px;
+    font-size: 18px;
+    color: #4d350c;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
 
 .article-item{
     margin-bottom: 5px;
